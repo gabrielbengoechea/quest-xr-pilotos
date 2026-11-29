@@ -1,5 +1,7 @@
 # Quest XR Pilots
 
+> **Moved.** These pilots now live in [xr-logistica-lab](https://github.com/gabrielbengoechea/xr-logistica-lab/tree/main/pilotos) (`pilotos/` folder) and open from the [student portal](https://gabrielbengoechea.github.io/xr-logistica-lab/). The pages in this repo redirect there.
+
 > Browser-based WebXR pilots for Meta Quest — logistics, industry and engineering experiences that open straight from the headset browser, with no installation.
 
 **[▶ Open the portal](https://gabrielbengoechea.github.io/quest-xr-pilotos/)** · Interfaces in Spanish · [Leer en español](README.es.md)

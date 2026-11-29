@@ -1,5 +1,7 @@
 # Pilotos XR para Meta Quest
 
+> **Se mudó.** Estos pilotos ahora viven en [xr-logistica-lab](https://github.com/gabrielbengoechea/xr-logistica-lab/tree/main/pilotos) (carpeta `pilotos/`) y se abren desde la [portada de estudiantes](https://gabrielbengoechea.github.io/xr-logistica-lab/). Las páginas de este repo redirigen allá.
+
 Aplicaciones WebXR (three.js r186) pensadas para Meta Quest 2 y preparadas para Quest 3.
 No requieren instalación: se abren desde el navegador del visor.
 
